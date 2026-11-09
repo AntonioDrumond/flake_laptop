@@ -47,6 +47,7 @@
         pix
         rawtherapee
         krita
+        wonderdraft
         vlc
 
         #Non raw text
