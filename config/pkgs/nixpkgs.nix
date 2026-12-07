@@ -2,7 +2,7 @@
 {
     nixpkgs.config = {
         allowUnfree = true;
-        permittedInsecurePackages = [ "ventoy-1.1.17" ];
+        permittedInsecurePackages = [ "ventoy-1.1.18" ];
     };
 
     environment.systemPackages = with pkgs; [
@@ -94,7 +94,6 @@
         prismlauncher
         google-chrome
         obs-studio
-        quartus-prime-lite
 
         # Gnome
         gnome-tweaks

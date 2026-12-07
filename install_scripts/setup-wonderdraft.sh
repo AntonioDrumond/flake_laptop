@@ -1,4 +1,3 @@
-#!/usr/bin/env bash
 # Registers a Wonderdraft .deb (any filename) with Nix's `requireFile` mechanism
 # so nixpkgs' `wonderdraft` package can build, then wires it into the flake's
 # system packages.
